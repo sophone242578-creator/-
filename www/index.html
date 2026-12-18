@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ระบบยืม–คืนหนังสือ</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-100 min-h-screen p-4 sm:p-8 text-slate-800">
+  <div class="max-w-3xl mx-auto bg-white rounded-2xl shadow-sm p-6">
+    <div class="flex items-center justify-between gap-4 mb-6">
+      <h1 class="text-2xl font-bold text-indigo-600">📚 ระบบยืม–คืนหนังสือ</h1>
+      <span class="text-xs bg-indigo-50 text-indigo-700 px-3 py-1 rounded-full font-medium">Capacitor Web</span>
+    </div>
+
+    <form id="bookForm" class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-6">
+      <input id="titleInput" type="text" placeholder="ชื่อหนังสือ" required
+        class="border border-slate-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-400">
+      <input id="borrowerInput" type="text" placeholder="ผู้ยืม (เว้นว่างถ้ายังว่าง)"
+        class="border border-slate-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-400">
+      <button type="submit"
+        class="bg-indigo-600 hover:bg-indigo-700 text-white font-medium rounded-lg px-4 py-2 transition">
+        เพิ่มหนังสือ
+      </button>
+    </form>
+
+    <ul id="bookList" class="divide-y divide-slate-200"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
