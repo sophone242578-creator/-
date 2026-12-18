@@ -1,0 +1,11 @@
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+#bookList li {
+  transition: background-color 0.15s ease;
+}
+
+#bookList li:hover {
+  background-color: #f8fafc;
+}
