@@ -1,0 +1,17 @@
+{
+  "name": "book-borrow-capacitor",
+  "version": "1.0.0",
+  "description": "ระบบยืม-คืนหนังสือ สำหรับห่อเป็นแอปมือถือด้วย Capacitor",
+  "scripts": {
+    "cap:add:android": "cap add android",
+    "cap:sync": "cap sync android",
+    "cap:open:android": "cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.0.0",
+    "@capacitor/core": "^8.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.0.0"
+  }
+}
