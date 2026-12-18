@@ -1,0 +1,8 @@
+{
+  "appId": "com.example.bookborrow",
+  "appName": "ยืม-คืนหนังสือ",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
